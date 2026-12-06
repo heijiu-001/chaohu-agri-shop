@@ -1,0 +1,1 @@
+var e=e=>Math.round(e.price*100)*e.quantity,t=t=>(t.items??[]).reduce((t,n)=>t+e(n),0)/100,n=e=>Number.isFinite(e)?`¥`+e.toFixed(2):`待定`,r=(e,t)=>String(e??``).toLowerCase().includes(t.trim().toLowerCase());export{t as i,n,e as r,r as t};
